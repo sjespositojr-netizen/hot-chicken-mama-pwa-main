@@ -5,7 +5,7 @@ export default function LocationMap() {
   const hoursList = [
     {
       label: "Monday – Saturday",
-      time: "12:00 PM – 9:00 PM",
+      time: "12:00 PM – 8:00 PM",
       active: today >= 1 && today <= 6,
     },
     {
